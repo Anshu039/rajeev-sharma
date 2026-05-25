@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>About Us - Gastroenterology Doctor</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fbff;
+    color:#333;
+}
+
+/* Hero Section */
+.about-hero{
+    background:linear-gradient(rgba(0,123,255,0.85),rgba(0,123,255,0.85)),
+    url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1600');
+    background-size:cover;
+    background-position:center;
+    padding:120px 8%;
+    text-align:center;
+    color:#fff;
+}
+
+.about-hero h1{
+    font-size:52px;
+    margin-bottom:15px;
+}
+
+.about-hero p{
+    font-size:18px;
+    max-width:750px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* About Doctor */
+.about-section{
+    padding:80px 8%;
+}
+
+.about-container{
+    display:flex;
+    align-items:center;
+    gap:50px;
+}
+
+.about-img{
+    flex:1;
+}
+
+.about-img img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.about-content{
+    flex:1;
+}
+
+.section-tag{
+    color:#ff8c00;
+    font-weight:600;
+    margin-bottom:10px;
+    display:inline-block;
+}
+
+.about-content h2{
+    font-size:42px;
+    color:#007bff;
+    margin-bottom:20px;
+}
+
+.about-content p{
+    line-height:1.9;
+    color:#555;
+    margin-bottom:15px;
+}
+
+.highlight-box{
+    display:flex;
+    gap:20px;
+    margin-top:30px;
+}
+
+.box{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    text-align:center;
+    flex:1;
+    transition:0.3s;
+    border-top:4px solid #ff8c00;
+}
+
+.box:hover{
+    transform:translateY(-8px);
+}
+
+.box i{
+    font-size:35px;
+    color:#007bff;
+    margin-bottom:15px;
+}
+
+.box h3{
+    font-size:20px;
+    margin-bottom:8px;
+}
+
+/* Why Choose */
+.why-section{
+    background:#eef6ff;
+    padding:80px 8%;
+    text-align:center;
+}
+
+.why-section h2{
+    font-size:42px;
+    color:#007bff;
+    margin-bottom:50px;
+}
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.why-card{
+    background:#fff;
+    padding:35px 25px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:.3s;
+}
+
+.why-card:hover{
+    transform:translateY(-10px);
+}
+
+.why-card i{
+    font-size:40px;
+    color:#ff8c00;
+    margin-bottom:20px;
+}
+
+.why-card h3{
+    color:#007bff;
+    margin-bottom:10px;
+}
+
+/* Mission Section */
+.mission-section{
+    padding:80px 8%;
+}
+
+.mission-container{
+    display:flex;
+    gap:30px;
+}
+
+.mission-box{
+    flex:1;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    border-left:5px solid #007bff;
+}
+
+.mission-box h3{
+    color:#007bff;
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+.mission-box p{
+    color:#555;
+    line-height:1.8;
+}
+
+/* Responsive */
+@media(max-width:992px){
+
+.about-container{
+    flex-direction:column;
+}
+
+.why-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.mission-container{
+    flex-direction:column;
+}
+
+.about-content h2{
+    font-size:34px;
+}
+
+.about-hero h1{
+    font-size:42px;
+}
+}
+
+@media(max-width:768px){
+
+.about-hero{
+    padding:90px 20px;
+}
+
+.about-hero h1{
+    font-size:34px;
+}
+
+.about-hero p{
+    font-size:15px;
+}
+
+.about-section,
+.why-section,
+.mission-section{
+    padding:60px 20px;
+}
+
+.about-content h2{
+    font-size:28px;
+}
+
+.highlight-box{
+    flex-direction:column;
+}
+
+.why-grid{
+    grid-template-columns:1fr;
+}
+
+.why-section h2{
+    font-size:30px;
+}
+
+.mission-box{
+    padding:30px 20px;
+}
+
+.box{
+    padding:20px;
+}
+}
+
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<section class="about-hero">
+    <h1>About Our Gastroenterology Care</h1>
+    <p>
+        Providing advanced digestive healthcare with compassion, expertise,
+        and personalized treatment for every patient.
+    </p>
+</section>
+
+<!-- About Doctor -->
+<section class="about-section">
+    <div class="about-container">
+
+        <div class="about-img">
+            <img src="ab.jpeg" alt="Doctor">
+        </div>
+
+        <div class="about-content">
+            <span class="section-tag">About Doctor</span>
+            <h2>Expert Gastroenterology Specialist</h2>
+
+            <p>
+                We specialize in diagnosing and treating digestive system disorders,
+                liver diseases, stomach issues, acid reflux, ulcers, IBS, and
+                gastrointestinal conditions with modern medical care.
+            </p>
+
+            <p>
+                Our mission is to provide compassionate and patient-centered
+                healthcare through advanced diagnosis and personalized treatment plans.
+            </p>
+
+            <div class="highlight-box">
+
+                <div class="box">
+                    <i class="fas fa-user-doctor"></i>
+                    <h3>Experienced Doctor</h3>
+                    <p>Years of trusted medical expertise.</p>
+                </div>
+
+                <div class="box">
+                    <i class="fas fa-hospital"></i>
+                    <h3>Advanced Treatment</h3>
+                    <p>Modern technology & diagnosis.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose -->
+<section class="why-section">
+    <h2>Why Choose Us</h2>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            <i class="fas fa-stethoscope"></i>
+            <h3>Expert Diagnosis</h3>
+            <p>Accurate evaluation for digestive health problems.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fas fa-heart-pulse"></i>
+            <h3>Patient Care</h3>
+            <p>Personalized and compassionate treatment.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fas fa-microscope"></i>
+            <h3>Modern Technology</h3>
+            <p>Advanced testing and procedures.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fas fa-user-shield"></i>
+            <h3>Trusted Expertise</h3>
+            <p>Professional and reliable healthcare.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Mission Vision -->
+<section class="mission-section">
+
+    <div class="mission-container">
+
+        <div class="mission-box">
+            <h3>Our Mission</h3>
+            <p>
+                To improve digestive health through expert diagnosis,
+                compassionate care, and advanced medical solutions.
+            </p>
+        </div>
+
+        <div class="mission-box">
+            <h3>Our Vision</h3>
+            <p>
+                To become a trusted center of excellence in
+                Gastroenterology and digestive wellness care.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

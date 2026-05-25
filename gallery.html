@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery - Gastroenterology Clinic</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fbff;
+}
+
+/* Gallery Section */
+.gallery-section{
+    padding:80px 8%;
+    background:#fff;
+}
+
+.gallery-container{
+    max-width:1300px;
+    margin:auto;
+}
+
+/* Heading */
+.gallery-heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.gallery-heading span{
+    color:#ff8c00;
+    font-weight:600;
+    font-size:18px;
+    display:block;
+    margin-bottom:10px;
+}
+
+.gallery-heading h2{
+    color:#007bff;
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.gallery-heading p{
+    color:#555;
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* Grid */
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+/* Gallery Card */
+.gallery-card{
+    overflow:hidden;
+    border-radius:20px;
+    position:relative;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    cursor:pointer;
+}
+
+.gallery-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    display:block;
+    transition:0.5s ease;
+}
+
+/* Hover Overlay */
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:linear-gradient(
+    rgba(0,123,255,0.75),
+    rgba(255,140,0,0.75));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:0;
+    transition:0.4s;
+}
+
+.overlay h3{
+    color:#fff;
+    font-size:24px;
+    text-align:center;
+}
+
+.gallery-card:hover img{
+    transform:scale(1.1);
+}
+
+.gallery-card:hover .overlay{
+    opacity:1;
+}
+
+/* Responsive */
+@media(max-width:992px){
+    .gallery-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+
+    .gallery-section{
+        padding:60px 20px;
+    }
+
+    .gallery-heading h2{
+        font-size:30px;
+    }
+
+    .gallery-heading p{
+        font-size:14px;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .gallery-card img{
+        height:260px;
+    }
+}
+</style>
+</head>
+<body>
+
+<section class="gallery-section">
+
+    <div class="gallery-container">
+
+        <div class="gallery-heading">
+            <span>Our Gallery</span>
+            <h2>Clinic & Healthcare Moments</h2>
+            <p>
+                Explore our clinic environment, patient care,
+                advanced facilities, and gastroenterology services.
+            </p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card">
+                <img src="i-1.jpeg" alt="">
+                <div class="overlay">
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="i-2.jpeg" alt="">
+                <div class="overlay">
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="i-3.jpeg" alt="">
+                <div class="overlay">
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="i-4.jpeg" alt="">
+                <div class="overlay">
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="i-5.jpeg" alt="">
+                <div class="overlay">
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="i-6.jpeg" alt="">
+                <div class="overlay">
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="i-7.jpeg" alt="">
+                <div class="overlay">
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="i-8.jpeg" alt="">
+                <div class="overlay">
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="i-9.jpeg" alt="">
+                <div class="overlay">
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="i-10.jpeg" alt="">
+                <div class="overlay">
+                </div>
+            </div>
+          
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
